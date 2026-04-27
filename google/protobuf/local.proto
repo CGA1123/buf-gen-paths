@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+// Note: file path is google/protobuf/local.proto on purpose — it shares the
+// google/protobuf/ prefix with wellknowntypes (timestamp.proto, any.proto, …).
+// The package name is intentionally NOT google.protobuf so this file is
+// unambiguously a local target, not part of the wellknowntypes module.
+package buf_gen_example.local;
+
+import "google/protobuf/timestamp.proto";
+
+message LocalMessage {
+  google.protobuf.Timestamp created_at = 1;
+}

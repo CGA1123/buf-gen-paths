@@ -1,0 +1,8 @@
+version: v2
+plugins:
+  - local: ./bin/list-files-plugin
+    out: gen-from-directory
+inputs:
+  - directory: .
+    paths:
+      - google/protobuf

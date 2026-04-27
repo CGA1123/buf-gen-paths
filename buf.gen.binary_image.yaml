@@ -1,0 +1,8 @@
+version: v2
+plugins:
+  - local: ./bin/list-files-plugin
+    out: gen-from-binary-image
+inputs:
+  - binary_image: image.binpb
+    paths:
+      - google/protobuf
